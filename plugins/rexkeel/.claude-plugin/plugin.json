@@ -1,0 +1,8 @@
+{
+  "name": "rexkeel",
+  "version": "1.0.0",
+  "description": "Analyse keelboat racing incidents under RRS 2025-2028 and the World Sailing Case Book, with an animated diagram and a bilingual (EN/TR) written decision. For learning only.",
+  "author": { "name": "uealpkocak" },
+  "homepage": "https://github.com/uealpkocak/RexKeel",
+  "keywords": ["sailing", "racing-rules", "rrs", "protest", "yelken"]
+}

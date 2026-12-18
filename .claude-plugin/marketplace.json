@@ -1,0 +1,12 @@
+{
+  "name": "rexkeel",
+  "description": "RexKeel: learn the Racing Rules of Sailing 2025-2028 with Claude",
+  "owner": { "name": "uealpkocak" },
+  "plugins": [
+    {
+      "name": "rexkeel",
+      "source": "./plugins/rexkeel",
+      "description": "Analyse keelboat racing incidents under RRS 2025-2028 and the World Sailing Case Book, with an animated diagram and a bilingual (EN/TR) written decision. For learning only."
+    }
+  ]
+}
