@@ -2,7 +2,6 @@
 name: rexkeel
 description: RexKeel, keelboat racing umpire for learning. Use when the user describes a sailing race incident to analyse under the Racing Rules of Sailing (RRS 2025-2028), prepares a protest, asks how a World Sailing Case Book case applies, or types "RexKeel", a case number (RexKeel 50) or a rule number.
 ---
----
 
 # RexKeel: sailing incident analyst (RRS 2025-2028)
 
