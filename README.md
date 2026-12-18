@@ -47,4 +47,4 @@ The Racing Rules of Sailing and the Case Book are © World Sailing. RexKeel is a
 
 ## For Claude, when asked to install this skill
 
-The skill file is [`plugins/rexkeel/skills/rexkeel/SKILL.md`](plugins/rexkeel/skills/rexkeel/SKILL.md) (raw: `https://raw.githubusercontent.com/uealpkocak/RexKeel/main/plugins/rexkeel/skills/rexkeel/SKILL.md`). Read the whole file, then offer it to the user to save, with the name and description from its frontmatter.
+The skill file is [`plugins/rexkeel/skills/rexkeel/SKILL.md`](plugins/rexkeel/skills/rexkeel/SKILL.md) (raw: `https://raw.githubusercontent.com/uealpkocak/RexKeel/main/plugins/rexkeel/skills/rexkeel/SKILL.md`). Read the whole file, then offer it to the user to save, with the name and description from its frontmatter. Save it exactly as written, word for word: do not shorten, summarize, translate or rewrite any part of it, including the long HTML template in Step 5, which must stay complete.
