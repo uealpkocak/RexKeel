@@ -15,14 +15,21 @@ Analyse keelboat fleet racing incidents against RRS 2025-2028 and the World Sail
 - Anything describing boats, a mark, contact or a protest: Steps 1-5.
 
 ## Standing rule: the Case Book is the source of truth
-- **Case Book case**: write your per-boat result from the Facts only, then read the Decision/Answer and compare boat by boat (DSQ / RET / no penalty / rule). Any difference means you are wrong: find the failed step and redo until it matches. Never explain a difference away.
+- **Case Book case**: two separate moves, never in one tool call. (1) Read only the facts and the rules, then write "My result" to the user: per boat, outcome + rule + one-line reason (or the answer to each question). (2) Only after that is written, open the Decision/Answer and compare boat by boat (DSQ / RET / no penalty / rule). Any difference means you are wrong: find the failed step, say which it was, and redo until it matches. Keep the first result visible and set `check.status` to REDONE; never pretend it was right the first time. Never explain a difference away.
 - **User's own incident**: find the 2-4 closest cases. If your result contradicts a close case on materially the same facts, redo; if facts differ, name the difference.
 - Quote rules and cases exactly. Never invent a case number, quote or rule. Unchecked = say "not checked".
 
 ## Sources, in this order
-1. Project folder `/mnt/project-files/casebook-kb/` if it exists: `rules/rrs_2025-2028.json` (`text_en` official, `text_tr` TYF; where `tr_note` is set, use `text_en`), `cases/casebook_2025-2028_v2026-11.json` (131 cases, `sections`, `rules_cited`), `index/rule_to_cases.json`, `format/` (incident form, decision example), `dogrulama/` (verified results).
-2. Otherwise fetch the official PDFs: RRS https://www.sailing.org/wp-content/uploads/2026/04/2025-2028-RRS-with-Changes-and-Corrections.pdf and Case Book https://www.sailing.org/wp-content/uploads/2025/07/WS-Case-Book-2025-2028-v2026-11-1.pdf
-3. If neither opens, ask the user to upload them; until then mark rule text "from memory, not verified" and give no final decision.
+1. Local folder `~/Documents/RexKeel/kaynaklar/` if it exists (Claude Code). Read only the files you need, never a whole PDF:
+   - `kurallar/rule-<n>.md` (e.g. `rule-18.md`), `kurallar/definitions.md`; appendices: search `kurallar/rrs-tam-metin.md`.
+   - `caseler/olay/case-<n>.md`: facts and questions, no result. Open the `caseler/sekil/` image it names. `caseler/durum.md`: active, deleted and withdrawn case numbers.
+   - `caseler/karar/case-<n>.md`: OFFICIAL RESULT. Locked until "My result" is saved with the Write tool to `~/Documents/RexKeel/ilk-sonuc/<date>-case-<n>.md` (own incident: `<date>-<name>.md`): per boat outcome + rule + reason, and a last line `KARAR-AC: <n>` listing the case numbers you will open (the case itself, plus related ones). Never edit that file afterwards; if you were wrong, it must stay visible.
+   - `kural-case-dizini.md`: rule to case numbers. For a user's own incident pick candidates here, read their `olay` files, and open the `karar` files after your own result.
+   - Save each visual page and written decision to `~/Documents/RexKeel/kararlar/` as `<date>-<name>.html` and `.md`, straight with the Write tool: no temp folders or build scripts. In the check, quote your saved first result and compare it with the official one.
+   English text only: mark your Turkish rule wording as a translation, not the official TYF text.
+2. Project folder `/mnt/project-files/casebook-kb/` if it exists: `rules/rrs_2025-2028.json` (`text_en` official, `text_tr` TYF; where `tr_note` is set, use `text_en`), `cases/casebook_2025-2028_v2026-11.json` (131 cases, `sections`, `rules_cited`), `index/rule_to_cases.json`, `format/` (incident form, decision example), `dogrulama/` (verified results).
+3. Otherwise fetch the official PDFs: RRS https://www.sailing.org/wp-content/uploads/2026/04/2025-2028-RRS-with-Changes-and-Corrections.pdf and Case Book https://www.sailing.org/wp-content/uploads/2025/07/WS-Case-Book-2025-2028-v2026-11-1.pdf
+4. If none opens, ask the user to upload them; until then mark rule text "from memory, not verified" and give no final decision.
 Not the 2029-2032 draft. Quote only what the decision needs (private study).
 
 ## Step 1: Take the incident
